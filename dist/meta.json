@@ -1,20 +1,20 @@
 {
-  "built_at": "2026-12-01T07:12:40Z",
+  "built_at": "2026-12-01T07:17:46Z",
   "files": {
     "full": {
       "count": 293885,
       "bytes": 10272512,
-      "sha256": "4c5186a197ead37f"
+      "sha256": "aa5a2768cd4078c8"
     },
     "lite": {
       "count": 2580,
       "bytes": 80029,
-      "sha256": "7a4276b8b43b82bc"
+      "sha256": "e50b005c0a9b4090"
     },
     "whitelist": {
       "count": 5,
       "bytes": 272,
-      "sha256": "87703316c91eaebf"
+      "sha256": "22fc6ef644c9d970"
     }
   },
   "stats": {
