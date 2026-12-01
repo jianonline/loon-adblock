@@ -1,0 +1,104 @@
+{
+  "built_at": "2026-12-01T07:12:40Z",
+  "files": {
+    "full": {
+      "count": 293885,
+      "bytes": 10272512,
+      "sha256": "4c5186a197ead37f"
+    },
+    "lite": {
+      "count": 2580,
+      "bytes": 80029,
+      "sha256": "7a4276b8b43b82bc"
+    },
+    "whitelist": {
+      "count": 5,
+      "bytes": 272,
+      "sha256": "87703316c91eaebf"
+    }
+  },
+  "stats": {
+    "raw_rules": 473461,
+    "full": {
+      "after_dedup": 299873,
+      "suffix_absorbed": 5988
+    },
+    "lite": {
+      "after_dedup": 3122,
+      "suffix_absorbed": 542
+    },
+    "whitelist": 5
+  },
+  "sources": [
+    {
+      "id": "adblockloon",
+      "name": "217heidai/adblockfilters",
+      "tier": "bulk",
+      "url": "https://gcore.jsdelivr.net/gh/217heidai/adblockfilters@dist/adblockloon.list",
+      "ok": true,
+      "lines": 257676,
+      "kept": 257661,
+      "error": ""
+    },
+    {
+      "id": "adrules",
+      "name": "adrules.top",
+      "tier": "bulk",
+      "url": "https://adrules.top/adrules.list",
+      "ok": true,
+      "lines": 206203,
+      "kept": 206201,
+      "error": ""
+    },
+    {
+      "id": "fmz-reject",
+      "name": "fmz200/wool_scripts rejectAd",
+      "tier": "bulk",
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/rule/rejectAd.list",
+      "ok": true,
+      "lines": 3820,
+      "kept": 2743,
+      "error": ""
+    },
+    {
+      "id": "fmz-blockads",
+      "name": "fmz200/wool_scripts blockAds",
+      "tier": "core",
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/plugin/blockAds.plugin",
+      "ok": true,
+      "lines": 4147,
+      "kept": 2902,
+      "error": ""
+    },
+    {
+      "id": "kelee-blockadv",
+      "name": "kelee BlockAdvertisers",
+      "tier": "core",
+      "url": "https://kelee.one/Tool/Loon/Lpx/BlockAdvertisers.lpx",
+      "ok": true,
+      "lines": 465,
+      "kept": 342,
+      "error": ""
+    },
+    {
+      "id": "kelee-httpdns",
+      "name": "kelee Block_HTTPDNS",
+      "tier": "core",
+      "url": "https://kelee.one/Tool/Loon/Lpx/Block_HTTPDNS.lpx",
+      "ok": true,
+      "lines": 209,
+      "kept": 160,
+      "error": ""
+    },
+    {
+      "id": "kelee-removeads",
+      "name": "kelee Remove_ads_by_keli",
+      "tier": "core",
+      "url": "https://kelee.one/Tool/Loon/Lpx/Remove_ads_by_keli.lpx",
+      "ok": true,
+      "lines": 34,
+      "kept": 24,
+      "error": ""
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "title": "Saya AdBlock for Loon",
+  "desc": "合并多个上游的 Loon 去广告规则，精确去重 + 后缀吸收，每日自动构建",
+  "ua": "Loon/3.5.1 CFNetwork/1494.0.7 Darwin/23.6.0",
+  "default_policy": "REJECT",
+  "tiers": {
+    "core": "轻量核心：社区精选的 App / 小程序广告域名，约 4k 条，适合只想挡主流广告的场景",
+    "bulk": "大订阅：全量广告域名（数十万条），命中率最高，规则体积大"
+  },
+  "sources": [
+    {
+      "id": "adblockloon",
+      "name": "217heidai/adblockfilters",
+      "tier": "bulk",
+      "format": "list",
+      "enabled": true,
+      "url": "https://gcore.jsdelivr.net/gh/217heidai/adblockfilters@dist/adblockloon.list",
+      "fallback_urls": [
+        "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockloon.list",
+        "https://ghfast.top/https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockloon.list"
+      ],
+      "homepage": "https://github.com/217heidai/adblockfilters",
+      "license": "GPL-3.0"
+    },
+    {
+      "id": "adrules",
+      "name": "adrules.top",
+      "tier": "bulk",
+      "format": "list",
+      "enabled": true,
+      "url": "https://adrules.top/adrules.list",
+      "homepage": "https://adrules.top",
+      "license": "见上游"
+    },
+    {
+      "id": "fmz-reject",
+      "name": "fmz200/wool_scripts rejectAd",
+      "tier": "bulk",
+      "format": "list",
+      "enabled": true,
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/rule/rejectAd.list",
+      "homepage": "https://github.com/fmz200/wool_scripts",
+      "license": "见上游"
+    },
+    {
+      "id": "fmz-blockads",
+      "name": "fmz200/wool_scripts blockAds",
+      "tier": "core",
+      "format": "plugin",
+      "enabled": true,
+      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/plugin/blockAds.plugin",
+      "homepage": "https://github.com/fmz200/wool_scripts",
+      "license": "见上游"
+    },
+    {
+      "id": "kelee-blockadv",
+      "name": "kelee BlockAdvertisers",
+      "tier": "core",
+      "format": "plugin",
+      "enabled": true,
+      "url": "https://kelee.one/Tool/Loon/Lpx/BlockAdvertisers.lpx",
+      "homepage": "https://kelee.one",
+      "license": "见上游"
+    },
+    {
+      "id": "kelee-httpdns",
+      "name": "kelee Block_HTTPDNS",
+      "tier": "core",
+      "format": "plugin",
+      "enabled": true,
+      "url": "https://kelee.one/Tool/Loon/Lpx/Block_HTTPDNS.lpx",
+      "homepage": "https://kelee.one",
+      "license": "见上游"
+    },
+    {
+      "id": "kelee-removeads",
+      "name": "kelee Remove_ads_by_keli",
+      "tier": "core",
+      "format": "plugin",
+      "enabled": true,
+      "url": "https://kelee.one/Tool/Loon/Lpx/Remove_ads_by_keli.lpx",
+      "homepage": "https://kelee.one",
+      "license": "见上游"
+    }
+  ],
+  "thresholds": {
+    "full_min": 150000,
+    "lite_min": 2000,
+    "shrink_ratio": 0.8
+  }
+}
