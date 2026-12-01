@@ -131,6 +131,25 @@ def parse_line(line: str, default_policy: str):
     return None
 
 
+HOSTS_LINE = re.compile(r"^(?:0\.0\.0\.0|127\.0\.0\.1|::1?)\s+(\S+)$")
+ADGUARD_LINE = re.compile(r"^\|\|([A-Za-z0-9.\-_]+)\^?(?:\$[a-z0-9,\-]+)?$")
+
+
+def convert_line(line: str, fmt: str) -> str:
+    """把 hosts / AdGuard(ABP) 写法转成 Loon 的 `TYPE, VALUE`。"""
+    if fmt == "hosts":
+        body = line.split("#")[0].strip()
+        m = HOSTS_LINE.match(body)
+        return f"DOMAIN-SUFFIX,{m.group(1)}" if m else ""
+    if fmt == "adguard":
+        body = line.strip()
+        if not body or body[0] in "!#[":
+            return ""
+        m = ADGUARD_LINE.match(body)
+        return f"DOMAIN-SUFFIX,{m.group(1)}" if m else ""
+    return line
+
+
 def rule_lines(text: str, fmt: str) -> list[str]:
     """取出一份文件里真正的规则行（插件只取 [Rule] 段）。"""
     if fmt != "plugin":
@@ -177,9 +196,10 @@ def collect_source(src: dict, cfg: dict) -> dict:
             last_err = f"suspiciously small payload ({len(text)} bytes) from {url}"
             continue
         raw_lines = rule_lines(text, src.get("format", "list"))
+        fmt = src.get("format", "list")
         kept = []
         for line in raw_lines:
-            parsed = parse_line(line, default_policy)
+            parsed = parse_line(convert_line(line, fmt), default_policy)
             if parsed:
                 kept.append(parsed)
         if not kept:

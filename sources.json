@@ -43,6 +43,19 @@
       "license": "见上游"
     },
     {
+      "id": "stevenblack",
+      "name": "StevenBlack/hosts",
+      "tier": "bulk",
+      "format": "hosts",
+      "enabled": true,
+      "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/StevenBlack/hosts@master/hosts"
+      ],
+      "homepage": "https://github.com/StevenBlack/hosts",
+      "license": "MIT"
+    },
+    {
       "id": "fmz-blockads",
       "name": "fmz200/wool_scripts blockAds",
       "tier": "core",
@@ -51,6 +64,19 @@
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/plugin/blockAds.plugin",
       "homepage": "https://github.com/fmz200/wool_scripts",
       "license": "见上游"
+    },
+    {
+      "id": "adguard-adservers",
+      "name": "AdGuard BaseFilter adservers",
+      "tier": "core",
+      "format": "adguard",
+      "enabled": true,
+      "url": "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt",
+      "fallback_urls": [
+        "https://cdn.jsdelivr.net/gh/AdguardTeam/AdguardFilters@master/BaseFilter/sections/adservers.txt"
+      ],
+      "homepage": "https://github.com/AdguardTeam/AdguardFilters",
+      "license": "GPL-3.0"
     },
     {
       "id": "kelee-blockadv",

@@ -1,31 +1,31 @@
 {
-  "built_at": "2026-12-01T07:17:46Z",
+  "built_at": "2026-12-01T07:38:16Z",
   "files": {
     "full": {
-      "count": 293885,
-      "bytes": 10272512,
-      "sha256": "aa5a2768cd4078c8"
+      "count": 301587,
+      "bytes": 10524814,
+      "sha256": "b0ab9783a8a4a76b"
     },
     "lite": {
-      "count": 2580,
-      "bytes": 80029,
-      "sha256": "e50b005c0a9b4090"
+      "count": 3856,
+      "bytes": 118936,
+      "sha256": "05c9ac7845497ceb"
     },
     "whitelist": {
       "count": 5,
       "bytes": 272,
-      "sha256": "22fc6ef644c9d970"
+      "sha256": "f61d4b5baed698b7"
     }
   },
   "stats": {
-    "raw_rules": 473461,
+    "raw_rules": 556682,
     "full": {
-      "after_dedup": 299873,
-      "suffix_absorbed": 5988
+      "after_dedup": 347768,
+      "suffix_absorbed": 46181
     },
     "lite": {
-      "after_dedup": 3122,
-      "suffix_absorbed": 542
+      "after_dedup": 4404,
+      "suffix_absorbed": 548
     },
     "whitelist": 5
   },
@@ -61,6 +61,16 @@
       "error": ""
     },
     {
+      "id": "stevenblack",
+      "name": "StevenBlack/hosts",
+      "tier": "bulk",
+      "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
+      "ok": true,
+      "lines": 87446,
+      "kept": 80617,
+      "error": ""
+    },
+    {
       "id": "fmz-blockads",
       "name": "fmz200/wool_scripts blockAds",
       "tier": "core",
@@ -68,6 +78,16 @@
       "ok": true,
       "lines": 4147,
       "kept": 2902,
+      "error": ""
+    },
+    {
+      "id": "adguard-adservers",
+      "name": "AdGuard BaseFilter adservers",
+      "tier": "core",
+      "url": "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt",
+      "ok": true,
+      "lines": 1527,
+      "kept": 1302,
       "error": ""
     },
     {
