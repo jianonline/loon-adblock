@@ -1,30 +1,30 @@
 {
-  "built_at": "2026-12-02T15:41:10Z",
+  "built_at": "2026-12-03T20:13:36Z",
   "files": {
     "full": {
-      "count": 302368,
-      "bytes": 10545132,
-      "sha256": "3b05aba55ac6489b"
+      "count": 303159,
+      "bytes": 10573421,
+      "sha256": "48d9dc32ea0a5758"
     },
     "lite": {
-      "count": 3857,
-      "bytes": 118965,
-      "sha256": "71f5514aac9df755"
+      "count": 3766,
+      "bytes": 115971,
+      "sha256": "970a35956eea4426"
     },
     "whitelist": {
       "count": 5,
       "bytes": 272,
-      "sha256": "d450ac6c9dbb1ee2"
+      "sha256": "90cdc02f8013dbad"
     }
   },
   "stats": {
-    "raw_rules": 557234,
+    "raw_rules": 557102,
     "full": {
-      "after_dedup": 348864,
-      "suffix_absorbed": 46496
+      "after_dedup": 349362,
+      "suffix_absorbed": 46203
     },
     "lite": {
-      "after_dedup": 4405,
+      "after_dedup": 4314,
       "suffix_absorbed": 548
     },
     "whitelist": 5
@@ -34,10 +34,10 @@
       "id": "adblockloon",
       "name": "217heidai/adblockfilters",
       "tier": "bulk",
-      "url": "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockloon.list",
+      "url": "https://gcore.jsdelivr.net/gh/217heidai/adblockfilters@dist/adblockloon.list",
       "ok": true,
-      "lines": 258226,
-      "kept": 258211,
+      "lines": 258286,
+      "kept": 258271,
       "error": ""
     },
     {
@@ -66,8 +66,8 @@
       "tier": "bulk",
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
       "ok": true,
-      "lines": 87446,
-      "kept": 80617,
+      "lines": 87438,
+      "kept": 80609,
       "error": ""
     },
     {
@@ -86,8 +86,8 @@
       "tier": "core",
       "url": "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt",
       "ok": true,
-      "lines": 1528,
-      "kept": 1303,
+      "lines": 1436,
+      "kept": 1211,
       "error": ""
     },
     {
