@@ -1,6 +1,6 @@
 # Saya AdBlock (lite)
 # 轻量核心版 · 只含社区精选 App/小程序广告域名
-# built: 2026-12-03T20:13:36Z | rules: 3766 | by github-actions
+# built: 2026-12-05T01:53:11Z | rules: 3767 | by github-actions
 DOMAIN,39d83s.com
 DOMAIN,a-remad.qm989.com
 DOMAIN,a.wkanx.com
@@ -2838,6 +2838,7 @@ DOMAIN-SUFFIX,rplog.baidu.com
 DOMAIN-SUFFIX,rqd.qq.com
 DOMAIN-SUFFIX,rs.sinajs.cn
 DOMAIN-SUFFIX,rsptkogqvascs.site
+DOMAIN-SUFFIX,rsrgkzgjaoxwo.website
 DOMAIN-SUFFIX,rt.funshion.net
 DOMAIN-SUFFIX,rtb.viewsense.ai
 DOMAIN-SUFFIX,rtbadzesto.com
