@@ -1,6 +1,6 @@
 # Saya AdBlock (whitelist)
 # 上游标记为 DIRECT 的放行域名 · 订阅时用 policy=DIRECT
-# built: 2026-12-05T01:53:11Z | rules: 5 | by github-actions
+# built: 2026-12-06T01:00:10Z | rules: 5 | by github-actions
 DOMAIN,code.sms.mob.com
 DOMAIN,init.sms.mob.com
 DOMAIN,sdk.verification.jiguang.cn
