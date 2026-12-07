@@ -1,27 +1,27 @@
 {
-  "built_at": "2026-12-06T01:00:10Z",
+  "built_at": "2026-12-07T01:16:19Z",
   "files": {
     "full": {
-      "count": 314635,
-      "bytes": 10934811,
-      "sha256": "da2b87fecc1febbb"
+      "count": 324314,
+      "bytes": 11275622,
+      "sha256": "254701a0519cc274"
     },
     "lite": {
       "count": 3770,
       "bytes": 116110,
-      "sha256": "1dbe678820d6aad5"
+      "sha256": "d081fa59f2c4dbb0"
     },
     "whitelist": {
       "count": 5,
       "bytes": 272,
-      "sha256": "baa8f893dbb83201"
+      "sha256": "11dec9990c1dff5c"
     }
   },
   "stats": {
-    "raw_rules": 566855,
+    "raw_rules": 578258,
     "full": {
-      "after_dedup": 361357,
-      "suffix_absorbed": 46722
+      "after_dedup": 371603,
+      "suffix_absorbed": 47289
     },
     "lite": {
       "after_dedup": 4318,
@@ -36,8 +36,8 @@
       "tier": "bulk",
       "url": "https://gcore.jsdelivr.net/gh/217heidai/adblockfilters@dist/adblockloon.list",
       "ok": true,
-      "lines": 268031,
-      "kept": 268016,
+      "lines": 279434,
+      "kept": 279419,
       "error": ""
     },
     {
@@ -56,7 +56,7 @@
       "tier": "bulk",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/rule/rejectAd.list",
       "ok": true,
-      "lines": 3820,
+      "lines": 3819,
       "kept": 2743,
       "error": ""
     },
@@ -76,7 +76,7 @@
       "tier": "core",
       "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/Loon/plugin/blockAds.plugin",
       "ok": true,
-      "lines": 4147,
+      "lines": 4146,
       "kept": 2902,
       "error": ""
     },
