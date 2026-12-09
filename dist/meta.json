@@ -1,27 +1,27 @@
 {
-  "built_at": "2026-12-08T06:28:49Z",
+  "built_at": "2026-12-09T04:09:21Z",
   "files": {
     "full": {
-      "count": 306802,
-      "bytes": 10685012,
-      "sha256": "40adaa277709cd4c"
+      "count": 322667,
+      "bytes": 11191854,
+      "sha256": "3740142da4583c56"
     },
     "lite": {
       "count": 3770,
       "bytes": 116110,
-      "sha256": "2ab9db4c59ecc898"
+      "sha256": "91735f8b11092715"
     },
     "whitelist": {
       "count": 5,
       "bytes": 272,
-      "sha256": "9b90e6493676f62b"
+      "sha256": "5584a7b84e3cab99"
     }
   },
   "stats": {
-    "raw_rules": 561155,
+    "raw_rules": 579164,
     "full": {
-      "after_dedup": 353759,
-      "suffix_absorbed": 46957
+      "after_dedup": 373565,
+      "suffix_absorbed": 50898
     },
     "lite": {
       "after_dedup": 4318,
@@ -36,8 +36,8 @@
       "tier": "bulk",
       "url": "https://gcore.jsdelivr.net/gh/217heidai/adblockfilters@dist/adblockloon.list",
       "ok": true,
-      "lines": 262331,
-      "kept": 262316,
+      "lines": 273269,
+      "kept": 273254,
       "error": ""
     },
     {
@@ -66,8 +66,8 @@
       "tier": "bulk",
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
       "ok": true,
-      "lines": 87438,
-      "kept": 80609,
+      "lines": 94509,
+      "kept": 87680,
       "error": ""
     },
     {
