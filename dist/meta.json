@@ -1,27 +1,27 @@
 {
-  "built_at": "2026-12-09T04:09:21Z",
+  "built_at": "2026-12-10T08:21:33Z",
   "files": {
     "full": {
-      "count": 322667,
-      "bytes": 11191854,
-      "sha256": "3740142da4583c56"
+      "count": 322186,
+      "bytes": 11177442,
+      "sha256": "1e6b75323c691dbc"
     },
     "lite": {
       "count": 3770,
       "bytes": 116110,
-      "sha256": "91735f8b11092715"
+      "sha256": "e8a4c0ff9458a458"
     },
     "whitelist": {
       "count": 5,
       "bytes": 272,
-      "sha256": "5584a7b84e3cab99"
+      "sha256": "6d21dab960f9ee42"
     }
   },
   "stats": {
-    "raw_rules": 579164,
+    "raw_rules": 584466,
     "full": {
-      "after_dedup": 373565,
-      "suffix_absorbed": 50898
+      "after_dedup": 373076,
+      "suffix_absorbed": 50890
     },
     "lite": {
       "after_dedup": 4318,
@@ -36,8 +36,8 @@
       "tier": "bulk",
       "url": "https://gcore.jsdelivr.net/gh/217heidai/adblockfilters@dist/adblockloon.list",
       "ok": true,
-      "lines": 273269,
-      "kept": 273254,
+      "lines": 278571,
+      "kept": 278556,
       "error": ""
     },
     {
