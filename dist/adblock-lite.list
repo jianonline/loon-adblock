@@ -1,6 +1,6 @@
 # Saya AdBlock (lite)
 # 轻量核心版 · 只含社区精选 App/小程序广告域名
-# built: 2026-12-12T10:10:24Z | rules: 3774 | by github-actions
+# built: 2026-12-13T08:00:09Z | rules: 3806 | by github-actions
 DOMAIN,39d83s.com
 DOMAIN,a-remad.qm989.com
 DOMAIN,a.wkanx.com
@@ -58,6 +58,7 @@ DOMAIN,admonitor.thepaper.cn
 DOMAIN,admusicpic.music.126.net
 DOMAIN,adnew.wifi8.com
 DOMAIN,adpai.thepaper.cn
+DOMAIN,adpinpai.video.weibocdn.com
 DOMAIN,adproxy.autohome.com.cn
 DOMAIN,adreq.vivo.com.cn
 DOMAIN,ads-img-qc.xhscdn.com
@@ -144,6 +145,7 @@ DOMAIN,banners.itunes.apple.com
 DOMAIN,bds.snssdk.com
 DOMAIN,beacon-api.aliyuncs.com
 DOMAIN,bgg.baidu.com
+DOMAIN,bootpreload.uve.weibo.com
 DOMAIN,business.msstatic.com
 DOMAIN,c.sm.cn
 DOMAIN,c1wx.lianwangtech.com
@@ -163,6 +165,7 @@ DOMAIN,cwx.lianwangtech.com
 DOMAIN,da.bridgeturbo.com
 DOMAIN,data-hoisin.coocaa.com
 DOMAIN,data.mistat.xiaomi.com
+DOMAIN,datacollection.uve.weibo.com
 DOMAIN,ddfs-public.ddimg.mobi
 DOMAIN,de.as.pptv.com
 DOMAIN,df.tanx.com
@@ -634,6 +637,7 @@ DOMAIN-SUFFIX,ad.thsi.cn
 DOMAIN-SUFFIX,ad.toutiao.com
 DOMAIN-SUFFIX,ad.turn.com
 DOMAIN-SUFFIX,ad.utop.ir
+DOMAIN-SUFFIX,ad.weibo.com
 DOMAIN-SUFFIX,ad.weshineapp.com
 DOMAIN-SUFFIX,ad.xelements.cn
 DOMAIN-SUFFIX,ad.xiaomi.com
@@ -697,6 +701,8 @@ DOMAIN-SUFFIX,adhunter.media
 DOMAIN-SUFFIX,adimages.go.com
 DOMAIN-SUFFIX,adimages.sina.com.hk
 DOMAIN-SUFFIX,adimg.mobile.sina.cn
+DOMAIN-SUFFIX,adimg.uve.weibo.com
+DOMAIN-SUFFIX,adimg.vue.weibo.com
 DOMAIN-SUFFIX,adimg3.search.naver.net
 DOMAIN-SUFFIX,adinall.com
 DOMAIN-SUFFIX,adinfo.aol.com
@@ -758,9 +764,11 @@ DOMAIN-SUFFIX,adroll.com
 DOMAIN-SUFFIX,adrs.sdo.com
 DOMAIN-SUFFIX,adrta.com
 DOMAIN-SUFFIX,ads-blocker-1.static-cloudflare.workers.dev
+DOMAIN-SUFFIX,ads-d.viber.com
 DOMAIN-SUFFIX,ads-twitter.com
 DOMAIN-SUFFIX,ads.123net.jp
 DOMAIN-SUFFIX,ads.avocet.io
+DOMAIN-SUFFIX,ads.aws.viber.com
 DOMAIN-SUFFIX,ads.dzeko11.st
 DOMAIN-SUFFIX,ads.linkedin.com
 DOMAIN-SUFFIX,ads.msn.com
@@ -771,6 +779,7 @@ DOMAIN-SUFFIX,ads.sibernetworks.com
 DOMAIN-SUFFIX,ads.sohu.com
 DOMAIN-SUFFIX,ads.topsex.cc
 DOMAIN-SUFFIX,ads.uc.cn
+DOMAIN-SUFFIX,ads.viber.com
 DOMAIN-SUFFIX,ads.vidoomy.com
 DOMAIN-SUFFIX,ads.yandex.com
 DOMAIN-SUFFIX,ads01.pages.dev
@@ -924,6 +933,8 @@ DOMAIN-SUFFIX,alephd.com
 DOMAIN-SUFFIX,alexametrics.com
 DOMAIN-SUFFIX,alienskins.cn
 DOMAIN-SUFFIX,alissl.ucdl.pp.uc.cn
+DOMAIN-SUFFIX,alitui.weibo.com
+DOMAIN-SUFFIX,alitui.weibo.com.cn
 DOMAIN-SUFFIX,aliunion.cn.yahoo.com
 DOMAIN-SUFFIX,allcuteboys.com
 DOMAIN-SUFFIX,als.baidu.com
@@ -1140,6 +1151,8 @@ DOMAIN-SUFFIX,birdgesdk.com
 DOMAIN-SUFFIX,bitcoines.com
 DOMAIN-SUFFIX,bitmedia.io
 DOMAIN-SUFFIX,biz.live.xunlei.com
+DOMAIN-SUFFIX,biz.weibo.com
+DOMAIN-SUFFIX,biz.weibo.com.cn
 DOMAIN-SUFFIX,biz5.kankan.com
 DOMAIN-SUFFIX,bktpcross.com
 DOMAIN-SUFFIX,bla.gtimg.com
@@ -1295,6 +1308,7 @@ DOMAIN-SUFFIX,click.hunantv.com
 DOMAIN-SUFFIX,click.mz.simba.taobao.com
 DOMAIN-SUFFIX,click.simba.taobao.com
 DOMAIN-SUFFIX,click.tz.simba.taobao.com
+DOMAIN-SUFFIX,click.uve.weibo.com
 DOMAIN-SUFFIX,click1n.soufun.com
 DOMAIN-SUFFIX,clickcanoe.com
 DOMAIN-SUFFIX,clickgate07.biz
@@ -1576,6 +1590,7 @@ DOMAIN-SUFFIX,download.bav.baidu.com
 DOMAIN-SUFFIX,download.sd.baidu.com
 DOMAIN-SUFFIX,download.zhushou.sogou.com
 DOMAIN-SUFFIX,downmobile.kugou.com
+DOMAIN-SUFFIX,dp.im.weibo.cn
 DOMAIN-SUFFIX,dpdvx.com
 DOMAIN-SUFFIX,dpvc.39.net
 DOMAIN-SUFFIX,dratio.com
@@ -1590,6 +1605,7 @@ DOMAIN-SUFFIX,dsp-eu.exe.bid
 DOMAIN-SUFFIX,dsp-impr.youdao.com
 DOMAIN-SUFFIX,dsp-impr2.youdao.com
 DOMAIN-SUFFIX,dsp.adfarm1.adition.com
+DOMAIN-SUFFIX,dsp.edm.weibo.cn
 DOMAIN-SUFFIX,dsp.simba.taobao.com
 DOMAIN-SUFFIX,dsp.toutiao.com
 DOMAIN-SUFFIX,dsp.youdao.com
@@ -1708,6 +1724,7 @@ DOMAIN-SUFFIX,fancyotter.me
 DOMAIN-SUFFIX,fanglinad.com
 DOMAIN-SUFFIX,fans.m.tmall.com
 DOMAIN-SUFFIX,farflung-permission.com
+DOMAIN-SUFFIX,fastimage.uve.weibo.com
 DOMAIN-SUFFIX,fav.simba.taobao.com
 DOMAIN-SUFFIX,fb.xk.miui.com
 DOMAIN-SUFFIX,fclick.baidu.com
@@ -1774,6 +1791,8 @@ DOMAIN-SUFFIX,game-res.meizu.com
 DOMAIN-SUFFIX,game.kugou.com
 DOMAIN-SUFFIX,game.kuwo.cn
 DOMAIN-SUFFIX,game.res.meizu.com
+DOMAIN-SUFFIX,game.weibo.cn
+DOMAIN-SUFFIX,game.weibo.com
 DOMAIN-SUFFIX,gamebox.kugou.com
 DOMAIN-SUFFIX,gamecenter.iqiyi.com
 DOMAIN-SUFFIX,gamengirls.com
@@ -1873,6 +1892,8 @@ DOMAIN-SUFFIX,guestworld.tripod.lycos.com
 DOMAIN-SUFFIX,gug.ku6cdn.com
 DOMAIN-SUFFIX,gujratiniduli.rest
 DOMAIN-SUFFIX,guomob.com
+DOMAIN-SUFFIX,gw5.push.mcp.weibo.cn
+DOMAIN-SUFFIX,gw6.push.mcp.weibo.cn
 DOMAIN-SUFFIX,gxe.husky.sogou.com
 DOMAIN-SUFFIX,gz-data.com
 DOMAIN-SUFFIX,gzads.com
@@ -2675,6 +2696,7 @@ DOMAIN-SUFFIX,profitableratecpmnetwork.com
 DOMAIN-SUFFIX,programattik.com
 DOMAIN-SUFFIX,prom.gome.com.cn
 DOMAIN-SUFFIX,promediaspace.my
+DOMAIN-SUFFIX,promote.biz.weibo.cn
 DOMAIN-SUFFIX,promote.caixin.com
 DOMAIN-SUFFIX,proxy.sec.miui.com
 DOMAIN-SUFFIX,prw.lenovomm.com
@@ -2918,6 +2940,7 @@ DOMAIN-SUFFIX,sdb.amazonaws.com
 DOMAIN-SUFFIX,sdfp.snssdk.com
 DOMAIN-SUFFIX,sdhahs.com
 DOMAIN-SUFFIX,sdkapp.mobile.sina.cn
+DOMAIN-SUFFIX,sdkapp.uve.weibo.com
 DOMAIN-SUFFIX,sdkclick.mobile.sina.cn
 DOMAIN-SUFFIX,sdn.kugou.com
 DOMAIN-SUFFIX,sdnstatistic.com
@@ -3219,6 +3242,7 @@ DOMAIN-SUFFIX,tu.baixing.com
 DOMAIN-SUFFIX,tubecontext.com
 DOMAIN-SUFFIX,tubexazimebeze.com
 DOMAIN-SUFFIX,tui.gtimg.com
+DOMAIN-SUFFIX,tui.weibo.com
 DOMAIN-SUFFIX,tuia.cn
 DOMAIN-SUFFIX,tuiguang.178.com
 DOMAIN-SUFFIX,tuiguang.meitu.com
@@ -3377,10 +3401,13 @@ DOMAIN-SUFFIX,warp.media.net
 DOMAIN-SUFFIX,waterloggedkind.com
 DOMAIN-SUFFIX,watson.live.com
 DOMAIN-SUFFIX,watson.microsoft.com
+DOMAIN-SUFFIX,wax.weibo.com
+DOMAIN-SUFFIX,wax.weibo.com.cn
 DOMAIN-SUFFIX,wayio.cn
 DOMAIN-SUFFIX,waytogrow.com
 DOMAIN-SUFFIX,wb.gtimg.com
 DOMAIN-SUFFIX,wbapp.mobile.sina.cn
+DOMAIN-SUFFIX,wbapp.uve.weibo.com
 DOMAIN-SUFFIX,wbclick.mobile.sina.cn
 DOMAIN-SUFFIX,wbpctips.mobile.sina.cn
 DOMAIN-SUFFIX,wearetopple.com
@@ -3394,6 +3421,7 @@ DOMAIN-SUFFIX,webp2p.letv.com
 DOMAIN-SUFFIX,webstat.kuwo.cn
 DOMAIN-SUFFIX,webstat.ws.126.net
 DOMAIN-SUFFIX,webtradingspot.com
+DOMAIN-SUFFIX,weibomingzi.com
 DOMAIN-SUFFIX,weishi.baidu.com
 DOMAIN-SUFFIX,wenoolgo.icu
 DOMAIN-SUFFIX,westfile-dl.click
@@ -3405,6 +3433,7 @@ DOMAIN-SUFFIX,wheelwheel.space
 DOMAIN-SUFFIX,whistleout.s3.amazonaws.com
 DOMAIN-SUFFIX,whoeverhow.com
 DOMAIN-SUFFIX,widget.convertiser.com
+DOMAIN-SUFFIX,widget.weibo.com
 DOMAIN-SUFFIX,widgets.cryptopicture.com
 DOMAIN-SUFFIX,wild-match.com
 DOMAIN-SUFFIX,willalland.info
@@ -3530,6 +3559,7 @@ DOMAIN-SUFFIX,zryydi.com
 DOMAIN-SUFFIX,zstnzufw.com
 DOMAIN-SUFFIX,zugasezuryjoxo.com
 DOMAIN-SUFFIX,zuimeitianqi.inveno.com
+DOMAIN-SUFFIX,zymo.mps.weibo.com
 DOMAIN-SUFFIX,zzlocalsquared.com
 DOMAIN-SUFFIX,zzpush.58.com
 DOMAIN-SUFFIX,zzyqkeniw.com
@@ -3683,6 +3713,8 @@ URL-REGEX,^https:\/\/sch\.line\.me\/api\/v\d\/ads$
 URL-REGEX,^https:\/\/uts-front\.line-apps\.com\/event$
 URL-REGEX,^https:\/\/uts-front\.line-apps\.com\/settings$
 URL-REGEX,^https:\/\/w\.line\.me\/adp\/api\/ad\/v\d\/
+URL-REGEX,^https?:\/\/api-cloudim\.api\.weibo\.com\/v1\/log\/
+URL-REGEX,^https?:\/\/api\.weibo\.cn\/2\/(push\/active|client\/addlog_batch|ad\/preload)
 IP-CIDR,101.124.19.122/32,no-resolve
 IP-CIDR,101.227.200.11/32,no-resolve
 IP-CIDR,101.227.200.28/32,no-resolve
