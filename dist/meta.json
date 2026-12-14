@@ -1,30 +1,30 @@
 {
-  "built_at": "2026-12-13T08:00:09Z",
+  "built_at": "2026-12-14T08:38:20Z",
   "files": {
     "full": {
-      "count": 319629,
-      "bytes": 11075401,
-      "sha256": "d38fd8830e0d431b"
+      "count": 322149,
+      "bytes": 11161258,
+      "sha256": "2d8d208b7b68e9c6"
     },
     "lite": {
-      "count": 3806,
-      "bytes": 117334,
-      "sha256": "9a03033c6a61b11f"
+      "count": 3807,
+      "bytes": 117375,
+      "sha256": "18b926ffbc9988e7"
     },
     "whitelist": {
       "count": 5,
       "bytes": 272,
-      "sha256": "f8e8c34724788a2d"
+      "sha256": "b70b33178321e9d9"
     }
   },
   "stats": {
-    "raw_rules": 601573,
+    "raw_rules": 608235,
     "full": {
-      "after_dedup": 370306,
-      "suffix_absorbed": 50677
+      "after_dedup": 373868,
+      "suffix_absorbed": 51719
     },
     "lite": {
-      "after_dedup": 4354,
+      "after_dedup": 4355,
       "suffix_absorbed": 548
     },
     "whitelist": 5
@@ -36,8 +36,8 @@
       "tier": "bulk",
       "url": "https://gcore.jsdelivr.net/gh/217heidai/adblockfilters@dist/adblockloon.list",
       "ok": true,
-      "lines": 277055,
-      "kept": 277040,
+      "lines": 280394,
+      "kept": 280379,
       "error": ""
     },
     {
@@ -46,8 +46,8 @@
       "tier": "bulk",
       "url": "https://adrules.top/adrules.list",
       "ok": true,
-      "lines": 224752,
-      "kept": 224750,
+      "lines": 224998,
+      "kept": 224996,
       "error": ""
     },
     {
@@ -66,8 +66,8 @@
       "tier": "bulk",
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
       "ok": true,
-      "lines": 94509,
-      "kept": 87680,
+      "lines": 97588,
+      "kept": 90755,
       "error": ""
     },
     {
@@ -86,8 +86,8 @@
       "tier": "core",
       "url": "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt",
       "ok": true,
-      "lines": 1445,
-      "kept": 1220,
+      "lines": 1446,
+      "kept": 1221,
       "error": ""
     },
     {
