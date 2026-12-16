@@ -1,30 +1,30 @@
 {
-  "built_at": "2026-12-15T14:42:50Z",
+  "built_at": "2026-12-16T08:56:51Z",
   "files": {
     "full": {
-      "count": 324148,
-      "bytes": 11240723,
-      "sha256": "2df3207ad818225e"
+      "count": 323847,
+      "bytes": 11231529,
+      "sha256": "3cd42b10b9756f71"
     },
     "lite": {
-      "count": 3812,
-      "bytes": 117531,
-      "sha256": "6dd8be394f9ac82a"
+      "count": 3813,
+      "bytes": 117566,
+      "sha256": "c533fb8fa138204b"
     },
     "whitelist": {
       "count": 5,
       "bytes": 272,
-      "sha256": "c78c947b8fb7e273"
+      "sha256": "c6bc0dc5b2649c8c"
     }
   },
   "stats": {
-    "raw_rules": 610981,
+    "raw_rules": 610809,
     "full": {
-      "after_dedup": 375904,
-      "suffix_absorbed": 51756
+      "after_dedup": 375599,
+      "suffix_absorbed": 51752
     },
     "lite": {
-      "after_dedup": 4360,
+      "after_dedup": 4361,
       "suffix_absorbed": 548
     },
     "whitelist": 5
@@ -36,8 +36,8 @@
       "tier": "bulk",
       "url": "https://gcore.jsdelivr.net/gh/217heidai/adblockfilters@dist/adblockloon.list",
       "ok": true,
-      "lines": 281020,
-      "kept": 281005,
+      "lines": 280537,
+      "kept": 280522,
       "error": ""
     },
     {
@@ -46,8 +46,8 @@
       "tier": "bulk",
       "url": "https://adrules.top/adrules.list",
       "ok": true,
-      "lines": 227108,
-      "kept": 227106,
+      "lines": 227417,
+      "kept": 227415,
       "error": ""
     },
     {
@@ -86,8 +86,8 @@
       "tier": "core",
       "url": "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt",
       "ok": true,
-      "lines": 1451,
-      "kept": 1226,
+      "lines": 1452,
+      "kept": 1227,
       "error": ""
     },
     {
