@@ -1,6 +1,6 @@
 # Saya AdBlock (lite)
 # 轻量核心版 · 只含社区精选 App/小程序广告域名
-# built: 2026-12-17T00:57:58Z | rules: 3813 | by github-actions
+# built: 2026-12-17T22:52:29Z | rules: 3822 | by github-actions
 DOMAIN,39d83s.com
 DOMAIN,a-remad.qm989.com
 DOMAIN,a.wkanx.com
@@ -687,6 +687,7 @@ DOMAIN-SUFFIX,addthis.com
 DOMAIN-SUFFIX,addthisedge.com
 DOMAIN-SUFFIX,adeng.hpplay.cn
 DOMAIN-SUFFIX,adeqmedia.com
+DOMAIN-SUFFIX,adexchangeclear.com
 DOMAIN-SUFFIX,adextra.51wnl-cq.com
 DOMAIN-SUFFIX,adflyer.media
 DOMAIN-SUFFIX,adfractal.com
@@ -728,6 +729,7 @@ DOMAIN-SUFFIX,admarvel.com
 DOMAIN-SUFFIX,admaster.cc
 DOMAIN-SUFFIX,admaster.com.cn
 DOMAIN-SUFFIX,admaster.cz
+DOMAIN-SUFFIX,admediacore.com
 DOMAIN-SUFFIX,admixer.co.kr
 DOMAIN-SUFFIX,admob.com
 DOMAIN-SUFFIX,admob.xiaomi.com
@@ -1173,6 +1175,7 @@ DOMAIN-SUFFIX,bobo.163.com
 DOMAIN-SUFFIX,boggindesire.com
 DOMAIN-SUFFIX,bojegoju.top
 DOMAIN-SUFFIX,bonnieradnetwork.se
+DOMAIN-SUFFIX,bony-teaching.com
 DOMAIN-SUFFIX,borsendental.com
 DOMAIN-SUFFIX,botanyreadersettlement.com
 DOMAIN-SUFFIX,boulder-collide.com
@@ -1189,6 +1192,7 @@ DOMAIN-SUFFIX,brightadnetwork.com
 DOMAIN-SUFFIX,bro.flyme.cn
 DOMAIN-SUFFIX,broadlyjukeboxunrevised.com
 DOMAIN-SUFFIX,browser.gwdang.com
+DOMAIN-SUFFIX,bruisedpollution.com
 DOMAIN-SUFFIX,brunettemattersrefused.com
 DOMAIN-SUFFIX,bshare.cn
 DOMAIN-SUFFIX,bshare.optimix.asia
@@ -1923,6 +1927,7 @@ DOMAIN-SUFFIX,hechaocheng.cn
 DOMAIN-SUFFIX,helpful-web.com
 DOMAIN-SUFFIX,helpfulmaple.com
 DOMAIN-SUFFIX,hentheautumnca.org
+DOMAIN-SUFFIX,heroagigo.com
 DOMAIN-SUFFIX,hestherchiffer.com
 DOMAIN-SUFFIX,hetcash.com
 DOMAIN-SUFFIX,heukmsactivator.com
@@ -2486,6 +2491,7 @@ DOMAIN-SUFFIX,nhgmymxth.com
 DOMAIN-SUFFIX,nicelymodulo.com
 DOMAIN-SUFFIX,nl.rcd.iqiyi.com
 DOMAIN-SUFFIX,nlog.baidu.com
+DOMAIN-SUFFIX,noobstriker.com
 DOMAIN-SUFFIX,noonewillshop.com
 DOMAIN-SUFFIX,notabl8.com
 DOMAIN-SUFFIX,notice.game.xiaomi.com
@@ -2643,6 +2649,7 @@ DOMAIN-SUFFIX,plarimoplus.com
 DOMAIN-SUFFIX,player.gliacloud.com
 DOMAIN-SUFFIX,plista.com
 DOMAIN-SUFFIX,plt.data.pplive.com
+DOMAIN-SUFFIX,plump-plastic.com
 DOMAIN-SUFFIX,plush-abuse.com
 DOMAIN-SUFFIX,plxnt.com
 DOMAIN-SUFFIX,pmm.people.com.cn
@@ -2845,6 +2852,7 @@ DOMAIN-SUFFIX,rhinokeen.com
 DOMAIN-SUFFIX,rich.kuwo.cn
 DOMAIN-SUFFIX,richmediaads.com
 DOMAIN-SUFFIX,richmob.cn
+DOMAIN-SUFFIX,riskaudioblinked.com
 DOMAIN-SUFFIX,ritzumafma.com
 DOMAIN-SUFFIX,river.zhidao.baidu.com
 DOMAIN-SUFFIX,rixengine.com
@@ -3239,6 +3247,7 @@ DOMAIN-SUFFIX,trustarc.com
 DOMAIN-SUFFIX,truste.com
 DOMAIN-SUFFIX,trustiseverything.de
 DOMAIN-SUFFIX,trustkiwi.com
+DOMAIN-SUFFIX,truthful-game.com
 DOMAIN-SUFFIX,truthfulsensor.com
 DOMAIN-SUFFIX,tt.biquge.la
 DOMAIN-SUFFIX,tt123.eastday.com
