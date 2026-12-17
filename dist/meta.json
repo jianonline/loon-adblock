@@ -1,27 +1,27 @@
 {
-  "built_at": "2026-12-16T08:56:51Z",
+  "built_at": "2026-12-17T00:57:58Z",
   "files": {
     "full": {
-      "count": 323847,
-      "bytes": 11231529,
-      "sha256": "3cd42b10b9756f71"
+      "count": 323870,
+      "bytes": 11232155,
+      "sha256": "6ae59f14ae37d0d5"
     },
     "lite": {
       "count": 3813,
       "bytes": 117566,
-      "sha256": "c533fb8fa138204b"
+      "sha256": "9f79780ae1847524"
     },
     "whitelist": {
       "count": 5,
       "bytes": 272,
-      "sha256": "c6bc0dc5b2649c8c"
+      "sha256": "73cc28850929e116"
     }
   },
   "stats": {
-    "raw_rules": 610809,
+    "raw_rules": 611481,
     "full": {
-      "after_dedup": 375599,
-      "suffix_absorbed": 51752
+      "after_dedup": 375621,
+      "suffix_absorbed": 51751
     },
     "lite": {
       "after_dedup": 4361,
@@ -36,8 +36,8 @@
       "tier": "bulk",
       "url": "https://gcore.jsdelivr.net/gh/217heidai/adblockfilters@dist/adblockloon.list",
       "ok": true,
-      "lines": 280537,
-      "kept": 280522,
+      "lines": 280918,
+      "kept": 280903,
       "error": ""
     },
     {
@@ -46,8 +46,8 @@
       "tier": "bulk",
       "url": "https://adrules.top/adrules.list",
       "ok": true,
-      "lines": 227417,
-      "kept": 227415,
+      "lines": 227708,
+      "kept": 227706,
       "error": ""
     },
     {
