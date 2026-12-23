@@ -1,6 +1,6 @@
 # Saya AdBlock (lite)
 # 轻量核心版 · 只含社区精选 App/小程序广告域名
-# built: 2026-12-22T23:52:50Z | rules: 3833 | by github-actions
+# built: 2026-12-23T23:45:04Z | rules: 3839 | by github-actions
 DOMAIN,39d83s.com
 DOMAIN,a-remad.qm989.com
 DOMAIN,a.wkanx.com
@@ -716,6 +716,7 @@ DOMAIN-SUFFIX,adjust.io
 DOMAIN-SUFFIX,adjust.net.in
 DOMAIN-SUFFIX,adk.funshion.com
 DOMAIN-SUFFIX,adkwai.com
+DOMAIN-SUFFIX,adlbnbntyyvvti.com
 DOMAIN-SUFFIX,adm.baidu.com
 DOMAIN-SUFFIX,adm.funshion.com
 DOMAIN-SUFFIX,adm.leju.com
@@ -910,6 +911,7 @@ DOMAIN-SUFFIX,afpimages.eastday
 DOMAIN-SUFFIX,afpimages.eastday.com
 DOMAIN-SUFFIX,afppcvyfyjs.com
 DOMAIN-SUFFIX,afrdtech.com
+DOMAIN-SUFFIX,agentlik.az
 DOMAIN-SUFFIX,agl003.com
 DOMAIN-SUFFIX,agl004.fun
 DOMAIN-SUFFIX,agl008.shop
@@ -1879,6 +1881,7 @@ DOMAIN-SUFFIX,gorgon.youdao.com
 DOMAIN-SUFFIX,gotchosen.com
 DOMAIN-SUFFIX,goto.sogou.com
 DOMAIN-SUFFIX,gozendata.com
+DOMAIN-SUFFIX,gpwcfnpuhfx.com
 DOMAIN-SUFFIX,grahuzvawo.de
 DOMAIN-SUFFIX,grand.ele.me
 DOMAIN-SUFFIX,grandiose-object.com
@@ -2181,6 +2184,7 @@ DOMAIN-SUFFIX,kdmupcsngkdoz.website
 DOMAIN-SUFFIX,kdnvieos.my
 DOMAIN-SUFFIX,kejet.com
 DOMAIN-SUFFIX,kejet.net
+DOMAIN-SUFFIX,kelpgrid.com
 DOMAIN-SUFFIX,kepler.jd.com
 DOMAIN-SUFFIX,keplerapi.jd.com
 DOMAIN-SUFFIX,keyrun.cn
@@ -2280,6 +2284,7 @@ DOMAIN-SUFFIX,lust-girls.com
 DOMAIN-SUFFIX,lustygg.com
 DOMAIN-SUFFIX,luugy.com
 DOMAIN-SUFFIX,lvscpsmrt.com
+DOMAIN-SUFFIX,lvsptrack.com
 DOMAIN-SUFFIX,lx-upload-log.yidianzixun.com
 DOMAIN-SUFFIX,lxcdn.dl.files.xiaomi.net
 DOMAIN-SUFFIX,lyapi.1391.com
@@ -2518,6 +2523,7 @@ DOMAIN-SUFFIX,oascentral.lycos.com
 DOMAIN-SUFFIX,oascentral.sina.com
 DOMAIN-SUFFIX,oascentral.sina.com.hk
 DOMAIN-SUFFIX,obtaintrout.com
+DOMAIN-SUFFIX,obviouswait.com
 DOMAIN-SUFFIX,ocolt.com
 DOMAIN-SUFFIX,ofbtrorzo.in
 DOMAIN-SUFFIX,offer-extensions.com
