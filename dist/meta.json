@@ -1,30 +1,30 @@
 {
-  "built_at": "2026-12-24T23:34:06Z",
+  "built_at": "2026-12-25T23:28:06Z",
   "files": {
     "full": {
-      "count": 327833,
-      "bytes": 11363703,
-      "sha256": "6a41b82432712a23"
+      "count": 328673,
+      "bytes": 11391198,
+      "sha256": "facc8f4a2c70faab"
     },
     "lite": {
-      "count": 3839,
-      "bytes": 118372,
-      "sha256": "f8a23731534ccec3"
+      "count": 3840,
+      "bytes": 118404,
+      "sha256": "30e6fe59067bbec7"
     },
     "whitelist": {
       "count": 5,
       "bytes": 272,
-      "sha256": "670a6c15234d440b"
+      "sha256": "150490505aa32b85"
     }
   },
   "stats": {
-    "raw_rules": 617788,
+    "raw_rules": 618537,
     "full": {
-      "after_dedup": 380256,
-      "suffix_absorbed": 52423
+      "after_dedup": 381238,
+      "suffix_absorbed": 52565
     },
     "lite": {
-      "after_dedup": 4387,
+      "after_dedup": 4388,
       "suffix_absorbed": 548
     },
     "whitelist": 5
@@ -36,8 +36,8 @@
       "tier": "bulk",
       "url": "https://gcore.jsdelivr.net/gh/217heidai/adblockfilters@dist/adblockloon.list",
       "ok": true,
-      "lines": 283362,
-      "kept": 283347,
+      "lines": 284253,
+      "kept": 284238,
       "error": ""
     },
     {
@@ -46,8 +46,8 @@
       "tier": "bulk",
       "url": "https://adrules.top/adrules.list",
       "ok": true,
-      "lines": 230293,
-      "kept": 230291,
+      "lines": 230149,
+      "kept": 230147,
       "error": ""
     },
     {
@@ -86,8 +86,8 @@
       "tier": "core",
       "url": "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt",
       "ok": true,
-      "lines": 1481,
-      "kept": 1256,
+      "lines": 1482,
+      "kept": 1257,
       "error": ""
     },
     {
@@ -96,7 +96,7 @@
       "tier": "core",
       "url": "https://kelee.one/Tool/Loon/Lpx/BlockAdvertisers.lpx",
       "ok": true,
-      "lines": 465,
+      "lines": 587,
       "kept": 342,
       "error": ""
     },
@@ -106,7 +106,7 @@
       "tier": "core",
       "url": "https://kelee.one/Tool/Loon/Lpx/Block_HTTPDNS.lpx",
       "ok": true,
-      "lines": 209,
+      "lines": 412,
       "kept": 160,
       "error": ""
     },
@@ -116,7 +116,7 @@
       "tier": "core",
       "url": "https://kelee.one/Tool/Loon/Lpx/Remove_ads_by_keli.lpx",
       "ok": true,
-      "lines": 34,
+      "lines": 44,
       "kept": 24,
       "error": ""
     }
