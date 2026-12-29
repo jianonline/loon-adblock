@@ -1,30 +1,30 @@
 {
-  "built_at": "2026-12-27T22:56:52Z",
+  "built_at": "2026-12-29T02:30:43Z",
   "files": {
     "full": {
-      "count": 324174,
-      "bytes": 11243015,
-      "sha256": "965fbd624b6f7263"
+      "count": 327201,
+      "bytes": 11351460,
+      "sha256": "931963c48dd971f1"
     },
     "lite": {
-      "count": 3840,
-      "bytes": 118404,
-      "sha256": "552036c524ecea51"
+      "count": 3843,
+      "bytes": 118497,
+      "sha256": "bd63bea29bb5d96b"
     },
     "whitelist": {
       "count": 5,
       "bytes": 272,
-      "sha256": "7a376ececafbaf0b"
+      "sha256": "0f8633e1f31b1995"
     }
   },
   "stats": {
-    "raw_rules": 609113,
+    "raw_rules": 613846,
     "full": {
-      "after_dedup": 373110,
-      "suffix_absorbed": 48936
+      "after_dedup": 375841,
+      "suffix_absorbed": 48640
     },
     "lite": {
-      "after_dedup": 4388,
+      "after_dedup": 4391,
       "suffix_absorbed": 548
     },
     "whitelist": 5
@@ -34,10 +34,10 @@
       "id": "adblockloon",
       "name": "217heidai/adblockfilters",
       "tier": "bulk",
-      "url": "https://gcore.jsdelivr.net/gh/217heidai/adblockfilters@dist/adblockloon.list",
+      "url": "https://raw.githubusercontent.com/217heidai/adblockfilters/dist/adblockloon.list",
       "ok": true,
-      "lines": 279969,
-      "kept": 279954,
+      "lines": 282669,
+      "kept": 282654,
       "error": ""
     },
     {
@@ -46,8 +46,8 @@
       "tier": "bulk",
       "url": "https://adrules.top/adrules.list",
       "ok": true,
-      "lines": 230935,
-      "kept": 230933,
+      "lines": 233487,
+      "kept": 233485,
       "error": ""
     },
     {
@@ -66,8 +66,8 @@
       "tier": "bulk",
       "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
       "ok": true,
-      "lines": 92884,
-      "kept": 86049,
+      "lines": 92361,
+      "kept": 85524,
       "error": ""
     },
     {
@@ -86,8 +86,8 @@
       "tier": "core",
       "url": "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/master/BaseFilter/sections/adservers.txt",
       "ok": true,
-      "lines": 1482,
-      "kept": 1257,
+      "lines": 1485,
+      "kept": 1260,
       "error": ""
     },
     {
