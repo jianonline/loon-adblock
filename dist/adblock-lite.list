@@ -1,6 +1,6 @@
 # Saya AdBlock (lite)
 # 轻量核心版 · 只含社区精选 App/小程序广告域名
-# built: 2026-12-30T00:47:54Z | rules: 3844 | by github-actions
+# built: 2026-12-31T00:30:13Z | rules: 3845 | by github-actions
 DOMAIN,39d83s.com
 DOMAIN,a-remad.qm989.com
 DOMAIN,a.wkanx.com
@@ -1825,6 +1825,7 @@ DOMAIN-SUFFIX,gdtimg.com
 DOMAIN-SUFFIX,gdyn.cnn.com
 DOMAIN-SUFFIX,gecko.me
 DOMAIN-SUFFIX,gemini.yahoo.com
+DOMAIN-SUFFIX,geniee.jp
 DOMAIN-SUFFIX,geo.yahoo.com
 DOMAIN-SUFFIX,gepush.com
 DOMAIN-SUFFIX,get.stoplocker.com
